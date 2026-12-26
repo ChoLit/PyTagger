@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>SPCM • Eight-channel time tagger</title>
+<defs>
+ <linearGradient id="shell" x2="0.15" y2="1"><stop stop-color="#f5fafc"/><stop offset="0.44" stop-color="#b6c8d2"/><stop offset="1" stop-color="#738a9e"/></linearGradient>
+ <linearGradient id="face" x2="0" y2="1"><stop stop-color="#173951"/><stop offset="1" stop-color="#071927"/></linearGradient>
+ <linearGradient id="lid" x2="0.75" y2="1"><stop stop-color="#416785"/><stop offset="1" stop-color="#15324a"/></linearGradient>
+ <linearGradient id="brass" x2="0.32" y2="1"><stop stop-color="#fff0af"/><stop offset="0.48" stop-color="#ffcb61"/><stop offset="1" stop-color="#c78126"/></linearGradient>
+</defs>
+<rect x="29" y="203" width="41" height="21" rx="6" fill="#10202b"/>
+<rect x="186" y="203" width="41" height="21" rx="6" fill="#10202b"/>
+<path d="M9 116 34 48Q38 36 53 36H203Q218 36 222 48L247 116Q249 121 249 130V196Q249 214 231 214H25Q7 214 7 196V130Q7 121 9 116Z" fill="url(#shell)" stroke="#0a1b2c" stroke-width="5"/>
+<path d="M17 118 42 51Q44 45 54 45H202Q212 45 214 51L239 118Z" fill="url(#lid)"/>
+<path d="M45 91H79L86 62H109L106 91H138L140 73H162L166 91H205" fill="none" stroke="#61ffdf" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="10" y="110" width="236" height="100" rx="15" fill="url(#shell)"/>
+<rect x="15" y="116" width="226" height="87" rx="11" fill="url(#face)" stroke="#051725" stroke-width="3"/>
+<path d="M31 135H56M67 135H76" stroke="#55eed4" stroke-width="7" stroke-linecap="round"/>
+<path d="M184 135H224" stroke="#5a8097" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(33.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(60.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(87.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(114.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(141.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(168.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(195.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+<g transform="translate(222.5 170)"><circle r="13" cy="2" fill="#030c15"/><circle r="11.5" fill="url(#brass)"/><circle r="6.5" fill="#482a13"/><circle r="4.8" fill="#0a1722"/><circle r="1.8" fill="#ffdc85"/></g>
+</svg>

@@ -1,0 +1,35 @@
+QMainWindow, QWidget#workspace, QWidget#side, QScrollArea, QWidget#traceContent, QSplitter, QDialog {background:@base@;}
+QWidget {color:@ink@;font:9pt "Segoe UI","Microsoft YaHei UI";}
+QLabel {background:transparent;}
+QLabel#brand {font-size:18px;font-weight:650;}
+QLabel#secondary, QLabel#coords, QLabel#fitStatus, QLabel#gateStatus {color:@muted@;}
+QLabel#state {background:@greenbg@;color:@green@;border-radius:5px;padding:4px 11px;font-weight:600;}
+QLabel#elapsed,QLabel[objectName$="Value"],QPlainTextEdit {font:10pt Consolas,"Microsoft YaHei UI";}
+QLabel[objectName$="Value"] {color:@blue@;font-weight:600;}
+QGroupBox#card, QFrame#rateBar, QWidget#channelRow {background:@panel@;border:1px solid @border@;border-radius:7px;}
+QGroupBox#card {padding-top:20px;font-weight:600;color:@ink@;}
+QGroupBox#card::title {subcontrol-origin:margin;subcontrol-position:top left;left:10px;top:6px;}
+QLabel#pointKey {color:@blue@;}
+QLabel#fitKey {color:@orange@;}
+QLabel[objectName$="Led"] {border-radius:4px;min-width:8px;max-width:8px;min-height:8px;max-height:8px;background:@border@;}
+QLabel[lit="true"] {background:@green@;}
+QPushButton,QLineEdit,QComboBox,QDoubleSpinBox,QPlainTextEdit,QMenu,QAbstractItemView,QToolTip {
+ background:@input@;border:1px solid @border@;border-radius:4px;padding:2px 6px;min-height:19px;selection-background-color:#2464b5;selection-color:white;}
+QLineEdit {font:10pt Consolas,"Microsoft YaHei UI";}
+QPushButton {font-weight:550;padding:2px 8px;}
+QPushButton#run:enabled,QPushButton#applyFit:enabled {background:@greenbg@;color:@green@;}
+QPushButton#scan:enabled,QPushButton#runList:enabled,QPushButton:checked {background:@bluebg@;color:@blue@;}
+QPushButton#stop:enabled,QPushButton#stopScan:enabled {background:@redbg@;color:@red@;}
+QPushButton:hover,QLineEdit:focus,QComboBox:focus {border-color:@blue@;}
+QPushButton:pressed {background:@bluebg@;}
+QPushButton:disabled,QLineEdit:disabled,QComboBox:disabled,QCheckBox:disabled {background:@base@;color:@muted@;border-color:@border@;}
+QProgressBar {border:0;background:@base@;text-align:center;color:@ink@;border-radius:4px;font:8pt Consolas;}
+QProgressBar::chunk {background:@bluebg@;border-radius:4px;}
+QSplitter::handle {background:@base@;}
+QSplitter::handle:hover {background:@border@;}
+QScrollBar:vertical {background:@base@;width:10px;}
+QScrollBar::handle:vertical {background:@border@;min-height:30px;border-radius:4px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0;}
+QMenu::item:selected {background:@bluebg@;}
+
+QGroupBox#card QLineEdit#factor {padding:2px;}

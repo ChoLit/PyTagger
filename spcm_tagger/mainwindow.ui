@@ -1,0 +1,1432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1470</width>
+        <height>790</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>SPCM  ·  Time Tagger 20   /   Cav1  —  Front Panel</string>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="panel" stretch="1,0,0,0">
+        <property name="spacing">
+          <number>5</number>
+        </property>
+        <item>
+          <layout class="QHBoxLayout" name="columns" stretch="21,26,22,31">
+            <property name="spacing">
+              <number>5</number>
+            </property>
+            <item>
+              <widget class="QFrame" name="controls">
+                <layout class="QVBoxLayout" name="controlsColumn" stretch="4,3,2">
+                  <property name="spacing">
+                    <number>5</number>
+                  </property>
+                  <item>
+                    <widget class="QGroupBox" name="acquisition">
+                      <property name="title">
+                        <string>Time Tagger control</string>
+                      </property>
+                      <layout class="QVBoxLayout" name="box18">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                        <item>
+                          <layout class="QHBoxLayout" name="box2">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="caption1">
+                                <property name="text">
+                                  <string>Mode</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QComboBox" name="mode">
+                                <item>
+                                  <property name="text">
+                                    <string>离线模拟</string>
+                                  </property>
+                                </item>
+                                <item>
+                                  <property name="text">
+                                    <string>实机 · Time Tagger 20</string>
+                                  </property>
+                                </item>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box3">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="runLed">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="run">
+                                <property name="text">
+                                  <string>Run</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="stop">
+                                <property name="text">
+                                  <string>STOP</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="closeButton">
+                                <property name="text">
+                                  <string>CLOSE</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box12">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box5">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption4">
+                                    <property name="text">
+                                      <string>RepeatTimes</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="repeat">
+                                    <property name="text">
+                                      <string>30</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box7">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption6">
+                                    <property name="text">
+                                      <string>Gate</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="actGateValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box9">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption8">
+                                    <property name="text">
+                                      <string>LoopTimes</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="loops">
+                                    <property name="text">
+                                      <string>1</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box11">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption10">
+                                    <property name="text">
+                                      <string>Loop</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="actLoopValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box17">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box14">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption13">
+                                    <property name="text">
+                                      <string>Pulse width (μs)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="widthValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box16">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption15">
+                                    <property name="text">
+                                      <string>PhotonNum</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="photonsValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QProgressBar" name="progress">
+                            <property name="value">
+                              <number>0</number>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QLabel" name="gateStatus">
+                            <property name="text">
+                              <string>Idle</string>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QGroupBox" name="ports">
+                      <property name="title">
+                        <string>Channel setting</string>
+                      </property>
+                      <layout class="QVBoxLayout" name="box32">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                        <item>
+                          <widget class="QPushButton" name="channelSettings">
+                            <property name="text">
+                              <string>CH1–8   Level / Delay...</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box23">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box20">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption19">
+                                    <property name="text">
+                                      <string>Signal channels</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="signalsEdit">
+                                    <property name="text">
+                                      <string>1,2</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box22">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption21">
+                                    <property name="text">
+                                      <string>Gate CH</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="trigger">
+                                    <property name="text">
+                                      <string>8</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QGroupBox" name="sequence">
+                      <property name="title">
+                        <string>Runlist</string>
+                      </property>
+                      <layout class="QVBoxLayout" name="box38">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                        <item>
+                          <widget class="QLabel" name="caption33">
+                            <property name="text">
+                              <string>VarList Path  ·  Variable</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box34">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLineEdit" name="listPath">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="openList">
+                                <property name="text">
+                                  <string>...</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box37">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="listLed">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="runList">
+                                <property name="text">
+                                  <string>Runlist</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box36">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption35">
+                                    <property name="text">
+                                      <string>Row</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="listRowValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+            <item>
+              <widget class="QFrame" name="waveforms">
+                <layout class="QVBoxLayout" name="waveformsColumn" stretch="0,0">
+                  <property name="spacing">
+                    <number>5</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="caption43">
+                      <property name="text">
+                        <string>Variable (Run)　 /　 Experiment data path</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <layout class="QHBoxLayout" name="box44">
+                      <property name="spacing">
+                        <number>5</number>
+                      </property>
+                      <item>
+                        <widget class="QLineEdit" name="runVariable">
+                          <property name="text">
+                            <string>0</string>
+                          </property>
+                          <property name="maximumSize">
+                            <size>
+                              <width>86</width>
+                              <height>16777215</height>
+                            </size>
+                          </property>
+                          <property name="toolTip">
+                            <string>普通 Run 的文件名变量，例如 -5 对应 -5.csv。Runlist 使用列表中的值。</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QLineEdit" name="folder">
+                          <property name="text">
+                            <string>data</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QPushButton" name="browse">
+                          <property name="text">
+                            <string>...</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+            <item>
+              <widget class="QFrame" name="cavity">
+                <layout class="QVBoxLayout" name="cavityColumn" stretch="1">
+                  <property name="spacing">
+                    <number>5</number>
+                  </property>
+                  <item>
+                    <widget class="QGroupBox" name="scanControl">
+                      <property name="title">
+                        <string>Scan control Cav1</string>
+                      </property>
+                      <layout class="QVBoxLayout" name="box78">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                        <item>
+                          <layout class="QHBoxLayout" name="box46">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="caption45">
+                                <property name="text">
+                                  <string>VISA address</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="refreshVisa">
+                                <property name="text">
+                                  <string>刷新</string>
+                                </property>
+                                <property name="toolTip">
+                                  <string>枚举本机 VISA 资源，保留当前地址</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="read">
+                                <property name="text">
+                                  <string>Read Hz</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QComboBox" name="address">
+                            <property name="editable">
+                              <bool>true</bool>
+                            </property>
+                            <property name="insertPolicy">
+                              <enum>QComboBox::NoInsert</enum>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box51">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box48">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption47">
+                                    <property name="text">
+                                      <string>Output</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QComboBox" name="output">
+                                    <item>
+                                      <property name="text">
+                                        <string>SOUR1</string>
+                                      </property>
+                                    </item>
+                                    <item>
+                                      <property name="text">
+                                        <string>SOUR2</string>
+                                      </property>
+                                    </item>
+                                    <item>
+                                      <property name="text">
+                                        <string>SOUR1 + SOUR2</string>
+                                      </property>
+                                    </item>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box50">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption49">
+                                    <property name="text">
+                                      <string>AWG RF (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="actualValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="rfRow">
+                            <item>
+                              <widget class="QLabel" name="rfLabel">
+                                <property name="text">
+                                  <string>AWG (Hz)</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QLineEdit" name="rfInput">
+                                <property name="text">
+                                  <string>80000000</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="setRf">
+                                <property name="text">
+                                  <string>Set RF</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box56">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box53">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption52">
+                                    <property name="text">
+                                      <string>Optical f₀ (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="center">
+                                    <property name="text">
+                                      <string>160000000</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box55">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption54">
+                                    <property name="text">
+                                      <string>N</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="factor">
+                                    <property name="text">
+                                      <string>+2</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box59">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box58">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption57">
+                                    <property name="text">
+                                      <string>Optical δ (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="delta">
+                                    <property name="text">
+                                      <string>0</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="setFreq">
+                                <property name="text">
+                                  <string>Set (f₀ + δ)/N</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box64">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box61">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption60">
+                                    <property name="text">
+                                      <string>Optical step (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="step">
+                                    <property name="text">
+                                      <string>50000</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box63">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption62">
+                                    <property name="text">
+                                      <string>Optical span (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="span">
+                                    <property name="text">
+                                      <string>2000000</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box69">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box66">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption65">
+                                    <property name="text">
+                                      <string>Average times</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="average">
+                                    <property name="text">
+                                      <string>3</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box68">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption67">
+                                    <property name="text">
+                                      <string>Probe time (μs)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="probe">
+                                    <property name="text">
+                                      <string>1000</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box74">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box71">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption70">
+                                    <property name="text">
+                                      <string>Count CH</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="scanChannels">
+                                    <property name="text">
+                                      <string>1</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box73">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption72">
+                                    <property name="text">
+                                      <string>Settle (ms)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLineEdit" name="settle">
+                                    <property name="text">
+                                      <string>20</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box75">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="scanLed">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="scan">
+                                <property name="text">
+                                  <string>SCAN CAVITY PROFILE</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box76">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="fitLed">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="fit">
+                                <property name="text">
+                                  <string>FIT LORENTZ</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="stopScan">
+                                <property name="text">
+                                  <string>STOP</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box77">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="applyLed">
+                                <property name="text">
+                                  <string>
+</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="applyFit">
+                                <property name="text">
+                                  <string>APPLY FIT</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QComboBox" name="sign">
+                                <item>
+                                  <property name="text">
+                                    <string>Positive peak</string>
+                                  </property>
+                                </item>
+                                <item>
+                                  <property name="text">
+                                    <string>Negative dip</string>
+                                  </property>
+                                </item>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QProgressBar" name="scanProgress">
+                            <property name="value">
+                              <number>0</number>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+            <item>
+              <widget class="QFrame" name="results">
+                <layout class="QVBoxLayout" name="resultsColumn" stretch="0,1,0,0">
+                  <property name="spacing">
+                    <number>5</number>
+                  </property>
+                  <item>
+                    <layout class="QHBoxLayout" name="spectrumHeader" stretch="1,0">
+                      <item>
+                        <widget class="QLabel" name="spectrumTitle">
+                          <property name="text">
+                            <string>Cav1 · Scan &amp; Fit</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QPushButton" name="resetSpectrum">
+                          <property name="text">
+                            <string>恢复全图</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </item>
+                  <item>
+                    <widget class="QWidget" name="spectrum">
+                      <layout class="QVBoxLayout" name="spectrumLayout">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                      </layout>
+                    </widget>
+                  </item>
+                  <item>
+                    <layout class="QHBoxLayout" name="spectrumLegend">
+                      <item>
+                        <widget class="QLabel" name="pointKey">
+                          <property name="text">
+                            <string>● 平均计数率</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QLabel" name="fitKey">
+                          <property name="text">
+                            <string>━ 洛伦兹拟合</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QCheckBox" name="showErrors">
+                          <property name="text">
+                            <string>误差棒 ±1σ</string>
+                          </property>
+                          <property name="checked">
+                            <bool>true</bool>
+                          </property>
+                          <property name="toolTip">
+                            <string>每个频率点重复测量的样本标准差</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </item>
+                  <item>
+                    <widget class="QGroupBox" name="parameters">
+                      <property name="title">
+                        <string>Best fit parameters</string>
+                      </property>
+                      <layout class="QVBoxLayout" name="box93">
+                        <property name="spacing">
+                          <number>5</number>
+                        </property>
+                        <item>
+                          <layout class="QHBoxLayout" name="box85">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box82">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption81">
+                                    <property name="text">
+                                      <string>Optical center (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="frequencyValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box84">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption83">
+                                    <property name="text">
+                                      <string>Optical FWHM (Hz)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="linewidthValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="box90">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <layout class="QVBoxLayout" name="box87">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption86">
+                                    <property name="text">
+                                      <string>Height (cps)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="heightValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                            <item>
+                              <layout class="QVBoxLayout" name="box89">
+                                <property name="spacing">
+                                  <number>5</number>
+                                </property>
+                                <item>
+                                  <widget class="QLabel" name="caption88">
+                                    <property name="text">
+                                      <string>Offset (cps)</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                                <item>
+                                  <widget class="QLabel" name="offsetValue">
+                                    <property name="text">
+                                      <string>—</string>
+                                    </property>
+                                  </widget>
+                                </item>
+                              </layout>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <layout class="QVBoxLayout" name="box92">
+                            <property name="spacing">
+                              <number>5</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="caption91">
+                                <property name="text">
+                                  <string>Optical shift = N × AWG RF (Hz)</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QLabel" name="opticalValue">
+                                <property name="text">
+                                  <string>—</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QLabel" name="fitStatus">
+                            <property name="text">
+                              <string>等待扫描</string>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+          </layout>
+        </item>
+        <item>
+          <widget class="QFrame" name="rateBar">
+            <layout class="QHBoxLayout" name="rateLayout">
+              <property name="topMargin">
+                <number>4</number>
+              </property>
+              <property name="bottomMargin">
+                <number>4</number>
+              </property>
+              <item>
+                <widget class="QLabel" name="rateLed">
+                  <property name="text">
+                    <string />
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateStatus">
+                  <property name="text">
+                    <string>离线 · cps</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel1">
+                  <property name="text">
+                    <string>CH1</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate1Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel2">
+                  <property name="text">
+                    <string>CH2</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate2Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel3">
+                  <property name="text">
+                    <string>CH3</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate3Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel4">
+                  <property name="text">
+                    <string>CH4</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate4Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel5">
+                  <property name="text">
+                    <string>CH5</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate5Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel6">
+                  <property name="text">
+                    <string>CH6</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate6Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel7">
+                  <property name="text">
+                    <string>CH7</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate7Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rateLabel8">
+                  <property name="text">
+                    <string>CH8</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="rate8Value">
+                  <property name="text">
+                    <string>—</string>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+        </item>
+        <item>
+          <widget class="QFrame" name="switchBar">
+            <layout class="QHBoxLayout" name="switchLayout">
+              <item>
+                <widget class="QCheckBox" name="saveData">
+                  <property name="text">
+                    <string>Save?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>保存门控实验计数和时间戳。手动应用拟合或自动校准成功后独立追加锁腔日志。</string>
+                  </property>
+                  <property name="checked">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="calibration">
+                  <property name="text">
+                    <string>Cav freq calibration?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>每行完成全部 Loop 后重新扫描并应用中心频率，包括最后一行</string>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="syncControl">
+                  <property name="text">
+                    <string>Control freq Sync?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>待确认控制光频率同步关系</string>
+                  </property>
+                  <property name="enabled">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="runControl">
+                  <property name="text">
+                    <string>Runlist Ctrl?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>待确认控制光设备及指令</string>
+                  </property>
+                  <property name="enabled">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="runCavity">
+                  <property name="text">
+                    <string>Runlist Cav?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>开启时每个 Loop 前设置 δ，关闭时 Variable 仅用于命名。校准独立生效。</string>
+                  </property>
+                  <property name="checked">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="calibration2">
+                  <property name="text">
+                    <string>Cav2 freq calibration?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>单腔模式</string>
+                  </property>
+                  <property name="enabled">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="runCavity2">
+                  <property name="text">
+                    <string>Runlist Cav2?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>单腔模式</string>
+                  </property>
+                  <property name="enabled">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QCheckBox" name="runScpi">
+                  <property name="text">
+                    <string>Runlist SCPI?</string>
+                  </property>
+                  <property name="toolTip">
+                    <string>外部 SCPI 设备尚未配置</string>
+                  </property>
+                  <property name="enabled">
+                    <bool>false</bool>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+        </item>
+        <item>
+          <layout class="QHBoxLayout" name="box94">
+            <property name="spacing">
+              <number>5</number>
+            </property>
+            <item>
+              <widget class="QPushButton" name="saveDefaults">
+                <property name="text">
+                  <string>保存为默认值</string>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <widget class="QLabel" name="status">
+                <property name="text">
+                  <string>就绪</string>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <widget class="QLabel" name="coords">
+                <property name="text">
+                  <string>
+</string>
+                </property>
+              </widget>
+            </item>
+          </layout>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>
