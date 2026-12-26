@@ -1,4 +1,4 @@
-# SPCM Time Tagger 20
+# PyTagger
 
 **[中文使用说明 · 快速开始与界面图解](docs/USAGE.md)**
 
@@ -6,10 +6,10 @@
 
 ## 源码安装
 
-将 [SPCM-TimeTagger](https://github.com/ChoLit/SPCM-TimeTagger) 与 [PhotonWorkbench](https://github.com/ChoLit/PhotonWorkbench) 克隆到同一父目录。使用独立 Python 3.13 环境，在父目录运行以下命令。两个仓库采用可编辑安装，修改源码后重启即可生效。
+将 [PyTagger](https://github.com/ChoLit/PyTagger) 与 [PhotonWorkbench](https://github.com/ChoLit/PhotonWorkbench) 克隆到同一父目录。使用独立 Python 3.13 环境，在父目录运行以下命令。两个仓库采用可编辑安装，修改源码后重启即可生效。
 
 ```powershell
-python -m pip install -e "./SPCM-TimeTagger[gui]" -e "./PhotonWorkbench"
+python -m pip install -e "./PyTagger[gui]" -e "./PhotonWorkbench"
 python -m spcm_tagger --self-test
 ```
 

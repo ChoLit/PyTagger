@@ -1,4 +1,4 @@
-# SPCM Time Tagger 操作手册
+# PyTagger 操作手册
 
 ## 快速开始 · 模拟采集
 
